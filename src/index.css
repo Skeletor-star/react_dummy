@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Reset ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background-color: #f5f4f8;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Custom scrollbar ───────────────────────────── */
+::-webkit-scrollbar        { width: 5px; height: 5px; }
+::-webkit-scrollbar-track  { background: #f0eef8; }
+::-webkit-scrollbar-thumb  { background: #c9b3eb; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #5B2DA8; }
+
+/* ── Drag handle cursor ─────────────────────────── */
+.drag-handle          { cursor: grab; }
+.drag-handle:active   { cursor: grabbing; }
+.dragging             { opacity: 0.45; }
+
+/* ── SQL syntax highlight classes ──────────────── */
+.sql-keyword  { color: #5B2DA8; font-weight: 600; }
+.sql-table    { color: #0d7490; }
+.sql-clause   { color: #d97706; font-weight: 600; }
+.sql-string   { color: #059669; }
+.sql-number   { color: #dc2626; }
